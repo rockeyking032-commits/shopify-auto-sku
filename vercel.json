@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/product-created.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/shopify/product-created",
+      "dest": "/api/product-created.js"
+    }
+  ]
+}
